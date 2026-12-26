@@ -1,0 +1,5 @@
+# the transcripts belong to R Street, so download them yourself (see data/README.md)
+data/*.csv
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
