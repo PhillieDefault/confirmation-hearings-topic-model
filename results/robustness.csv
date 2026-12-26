@@ -1,0 +1,17 @@
+run,statements,terms,words_matched,nominee_pct,senator_pct,ratio,co_party_pct,opposition_pct
+Baseline (Part II model),12058,3512,10,21.6,12.2,1.78,14.5,10.4
+Random seed 1,12058,3512,8,16.3,11.2,1.46,12.7,10.0
+Random seed 2,12058,3512,5,8.0,6.2,1.29,6.4,6.0
+Random seed 3,12058,3512,7,9.7,6.0,1.62,7.5,4.9
+Without Bork and Kavanaugh,9664,3071,7,18.0,15.4,1.17,16.3,14.8
+2005 to 2018 only,5399,3408,6,31.3,17.1,1.83,18.5,16.0
+Stop words kept,12058,3724,3,31.6,14.8,2.13,16.7,13.4
+Rare-word cutoff of 10,12058,6167,8,17.2,10.4,1.65,12.2,9.1
+Common-word cap of 20%,12058,3511,6,9.3,9.2,1.01,9.5,9.0
+Twenty topics,12058,3512,6,6.4,5.4,1.19,6.0,5.0
+"Random sample of 500, draw 1",500,1821,7,57.8,54.2,1.07,55.5,53.2
+"Random sample of 500, draw 2",500,2001,5,41.1,42.6,0.96,48.0,38.4
+"Random sample of 500, draw 3",500,1900,6,65.3,68.7,0.95,67.0,69.9
+"Random sample of 2000, draw 1",2000,3969,7,71.4,70.9,1.01,75.1,67.7
+"Random sample of 2000, draw 2",2000,4052,6,58.1,55.0,1.06,54.9,55.1
+"Random sample of 2000, draw 3",2000,3947,7,57.7,43.7,1.32,44.7,42.9
